@@ -1,0 +1,6 @@
+{
+  "name": "Hydrate Reminder",
+  "description": "A simple, polished water drink tracker and reminder application built with Jetpack Compose and Room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
